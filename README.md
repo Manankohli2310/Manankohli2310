@@ -8,15 +8,21 @@
 
 \<br/>
 
-
-\
-
+\<a href="[https://github.com/Manankohli2310](https://github.com/Manankohli2310)">
+\<img src="[https://img.shields.io/badge/GitHub-2B1D18?style=for-the-badge&logo=github&logoColor=FFF1DF](https://img.shields.io/badge/GitHub-2B1D18?style=for-the-badge\&logo=github\&logoColor=FFF1DF)"/>
+\</a>
+\<a href="[https://manankohli2310.github.io/PixelMorph/](https://manankohli2310.github.io/PixelMorph/)">
+\<img src="[https://img.shields.io/badge/Portfolio-C66B3D?style=for-the-badge&logo=googlechrome&logoColor=FFF1DF](https://img.shields.io/badge/Portfolio-C66B3D?style=for-the-badge\&logo=googlechrome\&logoColor=FFF1DF)"/>
+\</a>
+\<a href="YOUR_LINKEDIN_URL">
+\<img src="[https://img.shields.io/badge/LinkedIn-9B583A?style=for-the-badge&logo=linkedin&logoColor=FFF1DF](https://img.shields.io/badge/LinkedIn-9B583A?style=for-the-badge\&logo=linkedin\&logoColor=FFF1DF)"/>
+\</a>
 
 \</div>
 
 ---
 
-## ✦ A little about me
+## ✦ ABOUT ME
 
 ```python
 class Manan:
@@ -24,60 +30,56 @@ class Manan:
         self.role = "AI/ML Student"
         self.focus = ["Machine Learning", "AI Engineering", "MLOps"]
         self.languages = ["Python", "C++", "JavaScript"]
-        self.interests = [
-            "Building useful AI applications",
-            "Exploring Machine Learning",
-            "Turning ideas into real products"
-        ]
         self.mindset = "Learn by building"
 
-    def current_goal(self):
-        return "Build things that actually solve problems."
+    def goal(self):
+        return "Build intelligent things that solve real problems."
 
 me = Manan()
 ```
 
-I'm an AI/ML student passionate about understanding how intelligent systems work and building practical applications around them.
-
 - 🧠 Exploring Machine Learning and AI Engineering.
-- ⚙️ Learning how to build, deploy and maintain ML systems.
+- ⚙️ Learning to build, deploy and maintain ML systems.
 - 💻 Practising problem-solving with C++ and Python.
-- 🚀 Turning concepts into real-world projects.
-- 🎯 Working towards becoming an AI Engineer / MLOps Engineer.
+- 🚀 Turning concepts into practical projects.
 
 ---
 
-## ✦ My tech universe
+## ✦ TECH STACK
 
 \<div align="center">
 
 **LANGUAGES**
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,ts\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,ts\&theme=dark)"/>
 
 **AI / MACHINE LEARNING**
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv\&theme=dark)"/>
 
 **WEB DEVELOPMENT**
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi\&theme=dark)"/>
 
 **TOOLS & INFRASTRUCTURE**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode\&theme=dark)"/>
 
 \</div>
 
 ---
 
-## ✦ Selected creations
+## ✦ FEATURED PROJECTS
 
 \<div align="center">
 
-\<a href="[https://manankohli2310.github.io/PixelMorph/](https://manankohli2310.github.io/PixelMorph/)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=manan-kohli&repo=PixelMorph&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&border_color=713D27](https://github-readme-stats.vercel.app/api/pin/?username=manan-kohli\&repo=PixelMorph\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&border_color=713D27)" /> \</a>
+\<a href="[https://github.com/Manankohli2310/PixelMorph](https://github.com/Manankohli2310/PixelMorph)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310&repo=PixelMorph&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&border_color=713D27](https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310\&repo=PixelMorph\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&border_color=713D27)"/>
+\</a>
 
-\<a href="YOUR_CORTEX_FLOW_REPOSITORY_URL">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=manan-kohli&repo=cortexflowai&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&border_color=713D27](https://github-readme-stats.vercel.app/api/pin/?username=manan-kohli\&repo=cortexflowai\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&border_color=713D27)" /> \</a>
+\<a href="[https://github.com/Manankohli2310/cortexflowai](https://github.com/Manankohli2310/cortexflowai)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310&repo=cortexflowai&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&border_color=713D27](https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310\&repo=cortexflowai\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&border_color=713D27)"/>
+\</a>
 
 \</div>
 
@@ -85,7 +87,7 @@ I'm an AI/ML student passionate about understanding how intelligent systems work
 
 A browser-based image toolkit for converting, resizing, compressing and working with images.
 
-- Client-side processing.
+- Client-side image processing.
 - Image conversion and PDF utilities.
 - Focus on privacy and simplicity.
 
@@ -99,76 +101,58 @@ An analytics-focused project designed to make dataset exploration and analysis e
 - Automated dataset insights.
 - Interactive analytics workflows.
 
-[Explore the repository →](YOUR_CORTEX_FLOW_REPOSITORY_URL)
+[Explore Cortex Flow →](https://github.com/Manankohli2310/cortexflowai)
 
 ---
 
-## ✦ GitHub at a glance
+## ✦ GITHUB STATISTICS
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=manan-kohli&show_icons=true&hide_border=true&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&ring_color=E6A15A](https://github-readme-stats.vercel.app/api?username=manan-kohli\&show_icons=true\&hide_border=true\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&ring_color=E6A15A)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Manankohli2310&show_icons=true&hide_border=true&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&ring_color=E6A15A](https://github-readme-stats.vercel.app/api?username=Manankohli2310\&show_icons=true\&hide_border=true\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&ring_color=E6A15A)"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=manan-kohli&layout=compact&hide_border=true&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF](https://github-readme-stats.vercel.app/api/top-langs/?username=manan-kohli\&layout=compact\&hide_border=true\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Manankohli2310&layout=compact&hide_border=true&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF](https://github-readme-stats.vercel.app/api/top-langs/?username=Manankohli2310\&layout=compact\&hide_border=true\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF)"/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=manan-kohli&hide_border=true&background=2B1D18&ring=E6A15A&fire=C66B3D&currStreakLabel=E6A15A&sideLabels=FFF1DF&currStreakNum=FFF1DF&sideNums=FFF1DF&dates=B89B88](https://streak-stats.demolab.com?user=manan-kohli\&hide_border=true\&background=2B1D18\&ring=E6A15A\&fire=C66B3D\&currStreakLabel=E6A15A\&sideLabels=FFF1DF\&currStreakNum=FFF1DF\&sideNums=FFF1DF\&dates=B89B88)" />
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Manankohli2310&hide_border=true&background=2B1D18&ring=E6A15A&fire=C66B3D&currStreakLabel=E6A15A&sideLabels=FFF1DF&currStreakNum=FFF1DF&sideNums=FFF1DF&dates=B89B88](https://streak-stats.demolab.com?user=Manankohli2310\&hide_border=true\&background=2B1D18\&ring=E6A15A\&fire=C66B3D\&currStreakLabel=E6A15A\&sideLabels=FFF1DF\&currStreakNum=FFF1DF\&sideNums=FFF1DF\&dates=B89B88)"/>
 
 \</div>
 
 ---
 
-## ✦ What I'm exploring right now
+## ✦ CURRENTLY EXPLORING
 
-\<table> \<tr> \<td width="50%" valign="top">
-
-### 🧠 AI / ML
-
-- Machine Learning
-- Deep Learning foundations
-- Model evaluation
-- Feature engineering
-
-\</td> \<td width="50%" valign="top">
-
-### ⚙️ Engineering
-
-- Data Structures & Algorithms
-- FastAPI
-- Docker
-- ML deployment and MLOps
-
-\</td> \</tr> \</table>
+| AI / ML                   | Engineering                  |
+| :------------------------ | :--------------------------- |
+| Machine Learning          | Data Structures & Algorithms |
+| Deep Learning foundations | FastAPI                      |
+| Feature engineering       | Docker                       |
+| Model evaluation          | MLOps                        |
 
 ---
 
-## ✦ My development philosophy
+## ✦ MY PHILOSOPHY
 
 \<div align="center">
 
 ### "Don't just learn the technology. Build something meaningful with it."
 
-\<br/>
-
-`Curiosity`   ✦   `Consistency`   ✦   `Experimentation`   ✦   `Execution`
+`Curiosity` ✦ `Consistency` ✦ `Experimentation` ✦ `Execution`
 
 \</div>
 
 ---
 
-## ✦ Let's connect
-
-I'm always interested in connecting with people who enjoy building, experimenting, and learning about technology.
+## ✦ LET'S CONNECT
 
 \<div align="center">
 
-\
+Always interested in connecting with people who enjoy building, experimenting and learning about technology.
 
+\<a href="[https://github.com/Manankohli2310](https://github.com/Manankohli2310)"> \<img src="[https://img.shields.io/badge/Explore%20My%20Work-2B1D18?style=for-the-badge&logo=github&logoColor=FFF1DF](https://img.shields.io/badge/Explore%20My%20Work-2B1D18?style=for-the-badge\&logo=github\&logoColor=FFF1DF)"/> \</a>
 
-\<br/>
+\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/Connect%20With%20Me-C66B3D?style=for-the-badge&logo=linkedin&logoColor=FFF1DF](https://img.shields.io/badge/Connect%20With%20Me-C66B3D?style=for-the-badge\&logo=linkedin\&logoColor=FFF1DF)"/> \</a>
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2B1D18,45:713D27,100\:C66B3D](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:2B1D18,45:713D27,100\:C66B3D)" width="100%"/>
 
 \</div>
-
-\<!-- End of README -->
 
