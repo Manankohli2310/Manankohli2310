@@ -1,158 +1,121 @@
-&#x20;\<!-- GitHub Profile README -->
+ <!-- GitHub Profile README | Manan Kohli -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2B1D18,35:713D27,70\:C66B3D,100\:E6A15A&text=MANAN%20KOHLI&fontColor=FFF1DF&fontSize=52&fontAlignY=38&desc=Building%20Intelligent%20Things%20with%20Code&descAlignY=59&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:2B1D18,35:713D27,70\:C66B3D,100\:E6A15A\&text=MANAN%20KOHLI\&fontColor=FFF1DF\&fontSize=52\&fontAlignY=38\&desc=Building%20Intelligent%20Things%20with%20Code\&descAlignY=59\&descSize=16\&animation=fadeIn)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:164E63,100:6D28D9&height=200&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=58" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=E6A15A&center=true&vCenter=true&width=650&lines=AI%2FML+Enthusiast+%F0%9F%A4%96;Aspiring+AI+Engineer+%26+MLOps+Engineer;Turning+Ideas+into+Working+Projects;Learning.+Building.+Improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=3000\&pause=900\&color=E6A15A\&center=true\&vCenter=true\&width=650\&lines=AI%2FML+Enthusiast+%F0%9F%A4%96;Aspiring+AI+Engineer+%26+MLOps+Engineer;Turning+Ideas+into+Working+Projects;Learning.+Building.+Improving)." alt="Typing SVG"/>
+### AI/ML Developer | Aspiring MLOps Engineer
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+AI+%26+ML;Building+real-world+projects;Learning+DSA+with+C%2B%2B;Turning+ideas+into+working+products" />
 
-\<a href="[https://github.com/Manankohli2310](https://github.com/Manankohli2310)">
-\<img src="[https://img.shields.io/badge/GitHub-2B1D18?style=for-the-badge&logo=github&logoColor=FFF1DF](https://img.shields.io/badge/GitHub-2B1D18?style=for-the-badge\&logo=github\&logoColor=FFF1DF)"/>
-\</a>
-\<a href="[https://manankohli2310.github.io/PixelMorph/](https://manankohli2310.github.io/PixelMorph/)">
-\<img src="[https://img.shields.io/badge/Portfolio-C66B3D?style=for-the-badge&logo=googlechrome&logoColor=FFF1DF](https://img.shields.io/badge/Portfolio-C66B3D?style=for-the-badge\&logo=googlechrome\&logoColor=FFF1DF)"/>
-\</a>
-\<a href="YOUR_LINKEDIN_URL">
-\<img src="[https://img.shields.io/badge/LinkedIn-9B583A?style=for-the-badge&logo=linkedin&logoColor=FFF1DF](https://img.shields.io/badge/LinkedIn-9B583A?style=for-the-badge\&logo=linkedin\&logoColor=FFF1DF)"/>
-\</a>
+<br/>
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manan-kohli)
+[![Portfolio](https://img.shields.io/badge/Portfolio-164E63?style=for-the-badge&logo=googlechrome&logoColor=white)](https://manankohli2310.github.io/PixelMorph/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+</div>
 
 ---
 
-## ✦ ABOUT ME
+## `01 / ABOUT ME`
 
-```python
-class Manan:
-    def __init__(self):
-        self.role = "AI/ML Student"
-        self.focus = ["Machine Learning", "AI Engineering", "MLOps"]
-        self.languages = ["Python", "C++", "JavaScript"]
-        self.mindset = "Learn by building"
+Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passionate about building intelligent systems and practical software products.
 
-    def goal(self):
-        return "Build intelligent things that solve real problems."
+- Currently exploring **Machine Learning and Deep Learning**.
+- Learning **Data Structures & Algorithms using C++**.
+- Interested in **AI Engineering and MLOps**.
+- Building projects that solve practical problems.
+- Believe in learning by building, experimenting and improving.
 
-me = Manan()
-```
-
-- 🧠 Exploring Machine Learning and AI Engineering.
-- ⚙️ Learning to build, deploy and maintain ML systems.
-- 💻 Practising problem-solving with C++ and Python.
-- 🚀 Turning concepts into practical projects.
+> Turning curiosity into code, and code into something meaningful.
 
 ---
 
-## ✦ TECH STACK
+## `02 / TECH STACK`
 
-\<div align="center">
+**Languages**
 
-**LANGUAGES**
+![Python](https://skillicons.dev/icons?i=python,cpp,js,ts)
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,ts\&theme=dark)"/>
+**AI / Machine Learning**
 
-**AI / MACHINE LEARNING**
+![ML Stack](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv)
 
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv\&theme=dark)"/>
+**Development & Tools**
 
-**WEB DEVELOPMENT**
+![Tools](https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi,streamlit)
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi\&theme=dark)"/>
+**DevOps & Databases**
 
-**TOOLS & INFRASTRUCTURE**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode\&theme=dark)"/>
-
-\</div>
+![DevOps](https://skillicons.dev/icons?i=git,github,docker,linux,postgres)
 
 ---
 
-## ✦ FEATURED PROJECTS
+## `03 / FEATURED PROJECTS`
 
-\<div align="center">
+### ◈ PixelMorph
+**Browser-based image processing platform**
 
-\<a href="[https://github.com/Manankohli2310/PixelMorph](https://github.com/Manankohli2310/PixelMorph)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310&repo=PixelMorph&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&border_color=713D27](https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310\&repo=PixelMorph\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&border_color=713D27)"/>
-\</a>
+A collection of image utilities for converting, resizing and compressing images, designed around client-side processing.
 
-\<a href="[https://github.com/Manankohli2310/cortexflowai](https://github.com/Manankohli2310/cortexflowai)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310&repo=cortexflowai&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&border_color=713D27](https://github-readme-stats.vercel.app/api/pin/?username=Manankohli2310\&repo=cortexflowai\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&border_color=713D27)"/>
-\</a>
+- Image conversion
+- Image compression and resizing
+- Image to PDF
 
-\</div>
+[Live Project](https://manankohli2310.github.io/PixelMorph/)
 
-### 🟠 PixelMorph
+### ◈ Cortex Flow
+**Automated data analytics platform**
 
-A browser-based image toolkit for converting, resizing, compressing and working with images.
+An analytics project focused on simplifying dataset exploration, preparation and visualization.
 
-- Client-side image processing.
-- Image conversion and PDF utilities.
-- Focus on privacy and simplicity.
+- Data preparation
+- Feature intelligence
+- Statistical analysis
+- Interactive visualizations
 
-[Explore PixelMorph →](https://manankohli2310.github.io/PixelMorph/)
-
-### 🟤 Cortex Flow
-
-An analytics-focused project designed to make dataset exploration and analysis easier.
-
-- Data preparation and cleaning.
-- Automated dataset insights.
-- Interactive analytics workflows.
-
-[Explore Cortex Flow →](https://github.com/Manankohli2310/cortexflowai)
+[Repository](YOUR_CORTEX_FLOW_REPOSITORY_URL)
 
 ---
 
-## ✦ GITHUB STATISTICS
+## `04 / GITHUB ANALYTICS`
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Manankohli2310&show_icons=true&hide_border=true&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF&icon_color=C66B3D&ring_color=E6A15A](https://github-readme-stats.vercel.app/api?username=Manankohli2310\&show_icons=true\&hide_border=true\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF\&icon_color=C66B3D\&ring_color=E6A15A)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=manan-kohli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Manankohli2310&layout=compact&hide_border=true&bg_color=2B1D18&title_color=E6A15A&text_color=FFF1DF](https://github-readme-stats.vercel.app/api/top-langs/?username=Manankohli2310\&layout=compact\&hide_border=true\&bg_color=2B1D18\&title_color=E6A15A\&text_color=FFF1DF)"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manan-kohli&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=CBD5E1" />
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Manankohli2310&hide_border=true&background=2B1D18&ring=E6A15A&fire=C66B3D&currStreakLabel=E6A15A&sideLabels=FFF1DF&currStreakNum=FFF1DF&sideNums=FFF1DF&dates=B89B88](https://streak-stats.demolab.com?user=Manankohli2310\&hide_border=true\&background=2B1D18\&ring=E6A15A\&fire=C66B3D\&currStreakLabel=E6A15A\&sideLabels=FFF1DF\&currStreakNum=FFF1DF\&sideNums=FFF1DF\&dates=B89B88)"/>
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=manan-kohli&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE" />
 
-\</div>
-
----
-
-## ✦ CURRENTLY EXPLORING
-
-| AI / ML                   | Engineering                  |
-| :------------------------ | :--------------------------- |
-| Machine Learning          | Data Structures & Algorithms |
-| Deep Learning foundations | FastAPI                      |
-| Feature engineering       | Docker                       |
-| Model evaluation          | MLOps                        |
+</div>
 
 ---
 
-## ✦ MY PHILOSOPHY
+## `05 / CURRENTLY LEARNING`
 
-\<div align="center">
-
-### "Don't just learn the technology. Build something meaningful with it."
-
-`Curiosity` ✦ `Consistency` ✦ `Experimentation` ✦ `Execution`
-
-\</div>
+- Machine Learning algorithms and practical applications.
+- Deep Learning fundamentals.
+- Data Structures and Algorithms.
+- Model deployment and MLOps fundamentals.
+- Building scalable AI-powered applications.
 
 ---
 
-## ✦ LET'S CONNECT
+## `06 / LET'S CONNECT`
 
-\<div align="center">
+I'm always interested in connecting with developers, collaborating on interesting projects and exploring opportunities in AI/ML.
 
-Always interested in connecting with people who enjoy building, experimenting and learning about technology.
+<div align="center">
 
-\<a href="[https://github.com/Manankohli2310](https://github.com/Manankohli2310)"> \<img src="[https://img.shields.io/badge/Explore%20My%20Work-2B1D18?style=for-the-badge&logo=github&logoColor=FFF1DF](https://img.shields.io/badge/Explore%20My%20Work-2B1D18?style=for-the-badge\&logo=github\&logoColor=FFF1DF)"/> \</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-0B1020?style=for-the-badge&logo=github)](https://github.com/manan-kohli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/Connect%20With%20Me-C66B3D?style=for-the-badge&logo=linkedin&logoColor=FFF1DF](https://img.shields.io/badge/Connect%20With%20Me-C66B3D?style=for-the-badge\&logo=linkedin\&logoColor=FFF1DF)"/> \</a>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2B1D18,45:713D27,100\:C66B3D](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:2B1D18,45:713D27,100\:C66B3D)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:164E63,100:0B1020&height=110&section=footer" width="100%"/>
 
-\</div>
+**Thanks for visiting! Let's build something meaningful.**
 
+</div>
