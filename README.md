@@ -79,21 +79,7 @@ An analytics project focused on simplifying dataset exploration, preparation and
 
 ---
 
-## `04 / GITHUB ANALYTICS`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=manan-kohli&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manan-kohli&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=CBD5E1" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=manan-kohli&theme=tokyonight&hide_border=true&background=0B1020&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE" />
-
-</div>
-
----
-
-## `05 / CURRENTLY LEARNING`
+## `04 / CURRENTLY LEARNING`
 
 - Machine Learning algorithms and practical applications.
 - Deep Learning fundamentals.
@@ -103,7 +89,7 @@ An analytics project focused on simplifying dataset exploration, preparation and
 
 ---
 
-## `06 / LET'S CONNECT`
+## `05 / LET'S CONNECT`
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring opportunities in AI/ML.
 
