@@ -11,8 +11,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manan-kohli)
-[![Portfolio](https://img.shields.io/badge/Portfolio-164E63?style=for-the-badge&logo=googlechrome&logoColor=white)](https://manankohli2310.github.io/PixelMorph/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manankohli2310/)
 
 </div>
 
@@ -36,50 +35,19 @@ Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passion
 
 **Languages**
 
-![Python](https://skillicons.dev/icons?i=python,cpp,js,ts)
-
-**AI / Machine Learning**
-
-![ML Stack](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv)
+![Python](https://skillicons.dev/icons?i=python,cpp)
 
 **Development & Tools**
 
-![Tools](https://skillicons.dev/icons?i=html,css,react,tailwind,fastapi,streamlit)
+![Tools](https://skillicons.dev/icons?i=html,css,js,fastapi,streamlit)
 
 **DevOps & Databases**
 
-![DevOps](https://skillicons.dev/icons?i=git,github,docker,linux,postgres)
+![DevOps](https://skillicons.dev/icons?i=git,github,postgres)
 
 ---
 
-## `03 / FEATURED PROJECTS`
-
-### ◈ PixelMorph
-**Browser-based image processing platform**
-
-A collection of image utilities for converting, resizing and compressing images, designed around client-side processing.
-
-- Image conversion
-- Image compression and resizing
-- Image to PDF
-
-[Live Project](https://manankohli2310.github.io/PixelMorph/)
-
-### ◈ Cortex Flow
-**Automated data analytics platform**
-
-An analytics project focused on simplifying dataset exploration, preparation and visualization.
-
-- Data preparation
-- Feature intelligence
-- Statistical analysis
-- Interactive visualizations
-
-[Repository](YOUR_CORTEX_FLOW_REPOSITORY_URL)
-
----
-
-## `04 / CURRENTLY LEARNING`
+## `03 / CURRENTLY LEARNING`
 
 - Machine Learning algorithms and practical applications.
 - Deep Learning fundamentals.
@@ -89,7 +57,7 @@ An analytics project focused on simplifying dataset exploration, preparation and
 
 ---
 
-## `05 / LET'S CONNECT`
+## `04 / LET'S CONNECT`
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring opportunities in AI/ML.
 
