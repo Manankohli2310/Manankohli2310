@@ -10,7 +10,7 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manan-kohli)
+[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manankohli2310)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manankohli2310/)
 
 </div>
@@ -63,8 +63,8 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-0B1020?style=for-the-badge&logo=github)](https://github.com/manan-kohli)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-0B1020?style=for-the-badge&logo=github)](https://github.com/Manankohli2310)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manankohli2310/)
 
 <br/>
 
