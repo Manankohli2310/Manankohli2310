@@ -17,7 +17,7 @@
 
 ---
 
-## `01 / ABOUT ME`
+## `ABOUT ME`
 
 Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passionate about building intelligent systems and practical software products.
 
@@ -31,7 +31,7 @@ Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passion
 
 ---
 
-## `02 / TECH STACK`
+## `TECH STACK`
 
 **Languages**
 
@@ -47,7 +47,7 @@ Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passion
 
 ---
 
-## `03 / CURRENTLY LEARNING`
+## `CURRENTLY LEARNING`
 
 - Machine Learning algorithms and practical applications.
 - Deep Learning fundamentals.
@@ -57,7 +57,7 @@ Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passion
 
 ---
 
-## `04 / LET'S CONNECT`
+## `LET'S CONNECT`
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring opportunities in AI/ML.
 
