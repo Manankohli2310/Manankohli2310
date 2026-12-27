@@ -6,7 +6,7 @@
 
 ### AI/ML Developer | Aspiring MLOps Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+AI+%26+ML;Building+real-world+projects;Learning+DSA+with+C%2B%2B;Turning+ideas+into+working+products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+AI+%26+ML;Building+real-world+projects;Turning+ideas+into+working+products" />
 
 <br/>
 
