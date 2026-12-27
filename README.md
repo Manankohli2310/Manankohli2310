@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:164E63,100:6D28D9&height=200&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=200&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=58" width="100%"/>
 
 ### AI/ML Developer | Aspiring MLOps Engineer
 
@@ -68,7 +68,7 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:164E63,100:0B1020&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=110&section=footer" width="100%"/>
 
 Thanks for visiting! Let's build something meaningful.
 
