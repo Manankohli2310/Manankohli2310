@@ -2,74 +2,78 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=200&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E40AF,100:60A5FA&height=160&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=48&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=75" width="100%"/>
 
 ### AI/ML Developer | Aspiring MLOps Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+AI+%26+ML;Building+real-world+projects;Turning+ideas+into+working+products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+AI+%26+ML;Building+real-world+projects;Turning+ideas+into+working+products;Learning+%2F+Building+%2F+Improving" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manankohli2310)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manankohli2310/)
+[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manankohli2310)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manankohli2310/)
 
 </div>
 
 ---
 
-## ABOUT ME
+## 👨‍💻 ABOUT ME
 
-Hey! I'm Manan Kohli, an undergraduate AI & Machine Learning student passionate about building intelligent systems and practical software products.
+Hey! I'm **Manan Kohli**, an undergraduate AI & Machine Learning student passionate about building intelligent systems and practical software products.
 
-Currently exploring Machine Learning and Deep Learning.
-Learning Data Structures & Algorithms using C++.
-Interested in AI Engineering and MLOps.
-Building projects that solve practical problems.
-Believe in learning by building, experimenting and improving.
+- Exploring Machine Learning and Deep Learning.
+- Learning Data Structures & Algorithms using C++.
+- Interested in AI Engineering and MLOps.
+- Building projects that solve practical problems.
+- Believe in learning by building, experimenting and improving.
 
-Turning curiosity into code, and code into something meaningful.
+> Turning curiosity into code, and code into something meaningful.
 
 ---
 
-## TECH STACK
+## ⚡ TECH STACK
 
-Languages
+**Languages**
 
 ![Python](https://skillicons.dev/icons?i=python,cpp)
 
-Development & Tools
+**Development & Frameworks**
 
-![Tools](https://skillicons.dev/icons?i=html,css,js,fastapi,streamlit)
+![Development](https://skillicons.dev/icons?i=html,css,js,fastapi,streamlit)
 
-DevOps & Databases
+**DevOps & Databases**
 
-![DevOps](https://skillicons.dev/icons?i=git,github,postgres)
-
----
-
-## CURRENTLY LEARNING
-
-Machine Learning algorithms and practical applications.
-Deep Learning fundamentals.
-Data Structures and Algorithms.
-Model deployment and MLOps fundamentals.
-Building scalable AI-powered applications.
+![Tools](https://skillicons.dev/icons?i=git,github,postgres)
 
 ---
 
-## LET'S CONNECT
+## 📚 CURRENTLY LEARNING
+
+| Area | Focus |
+|---|---|
+| Machine Learning | Algorithms and practical applications |
+| Deep Learning | Core concepts and fundamentals |
+| Data Structures & Algorithms | Problem solving using C++ |
+| MLOps | Model deployment and workflow fundamentals |
+| AI Development | Building practical AI-powered applications |
+
+---
+
+## 🤝 LET'S CONNECT
 
 I'm always interested in connecting with developers, collaborating on interesting projects and exploring opportunities in AI/ML.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Explore%20my%20work-0B1020?style=for-the-badge&logo=github)](https://github.com/Manankohli2310)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manankohli2310/)
+[![GitHub](https://img.shields.io/badge/EXPLORE%20MY%20WORK-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manankohli2310)
+[![LinkedIn](https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manankohli2310/)
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052E16,50:15803D,100:4ADE80&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:2563EB,100:0F172A&height=5&section=footer" width="100%"/>
 
-Thanks for visiting! Let's build something meaningful.
+### Thanks for visiting!
+
+*Let's build something meaningful.*
 
 </div>
