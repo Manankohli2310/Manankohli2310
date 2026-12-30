@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E40AF,100:60A5FA&height=160&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=48&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:BAE6FD,50:60A5FA,100:2563EB&height=160&section=header&text=MANAN%20KOHLI&fontSize=55&fontColor=FFFFFF&fontAlignY=48&desc=Building%20Intelligent%20Things&descSize=16&descAlignY=75" width="100%"/>
 
 ### AI/ML Developer | Aspiring MLOps Engineer
 
