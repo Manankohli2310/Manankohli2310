@@ -70,7 +70,7 @@ I'm always interested in connecting with developers, collaborating on interestin
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:60A5FA,50:2563EB,100:0F172A&height=5&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E0F2FE,50:BAE6FD,100:7DD3FC&height=5&section=footer" width="100%"/>
 
 ### Thanks for visiting!
 
